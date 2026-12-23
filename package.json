@@ -1,0 +1,12 @@
+{
+  "name": "cloudy-plugin-bodian",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Cloudy 波点音乐音源插件（同时兼容 MyGo Music）",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check index.js && node --test"
+  }
+}

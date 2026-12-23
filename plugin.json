@@ -1,0 +1,49 @@
+{
+  "id": "bodian",
+  "name": "Bodian Music",
+  "version": "1.1.0",
+  "description": "波点音乐音源插件：搜索、播放、歌词、专辑、歌手、歌单、账号歌单与发现页",
+  "author": "cloudy-bodian",
+  "minAppVersion": "0.1.17",
+  "main": "index.js",
+  "playback": "stream",
+  "permissions": {
+    "network": ["bd-api.kuwo.cn", "mlyric.kuwo.cn"]
+  },
+  "settings": [
+    {
+      "key": "diagnose",
+      "label": "Login & device status",
+      "help": "Shows the current account, where the session is kept, the device ID and the last sign-in result",
+      "type": "action",
+      "button": "View status"
+    }
+  ],
+  "navigation": [
+    { "title": "Discover", "builtin": "home", "icon": "home" },
+    { "title": "Radio", "builtin": "stations", "icon": "radio" },
+    { "title": "Charts", "page": "charts", "icon": "chart" },
+    { "title": "Playlist Square", "page": "square", "icon": "playlist" },
+    { "title": "Music Calendar", "page": "calendar", "icon": "calendar" },
+    { "title": "Topics", "page": "topics", "icon": "podcast" },
+    { "title": "Listening Stats", "page": "stats", "icon": "artist" },
+    { "title": "Liked Songs", "builtin": "liked", "icon": "heart" }
+  ],
+  "cloudy": {
+    "api": 1,
+    "minVersion": "1.5.5",
+    "extensions": {
+      "discover": 1,
+      "radio": 1,
+      "library": 1,
+      "threads": 1,
+      "download": 1
+    },
+    "qualities": [
+      { "id": "standard", "label": "标准" },
+      { "id": "high", "label": "高品" },
+      { "id": "lossless", "label": "无损" }
+    ],
+    "services": ["secrets", "emit"]
+  }
+}
